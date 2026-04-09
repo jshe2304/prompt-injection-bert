@@ -1,0 +1,10 @@
+model_name: microsoft/deberta-v3-base
+max_length: 512
+learning_rate: 2.0e-5
+batch_size: 32
+num_epochs: 2
+warmup_ratio: 0.06
+weight_decay: 0.01
+max_grad_norm: 1.0
+fp16: true
+class_weight: balanced
